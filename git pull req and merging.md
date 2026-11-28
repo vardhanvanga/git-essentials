@@ -49,3 +49,7 @@ hint: Disable this message with "git config set advice.forceDeleteBranch false"
 getting error like above so -d worked before cause we used create a merge commit as it save every merge into main branch 
 but in this time we used squash and merge as it creates single commit out of all the commits to keep github clean so 
 git thinks the branch is not merge so it will bypasses by -D by forcefully .
+
+``` git checkout -b test/pr-template ```
+    - it will created for test/ prefix  purpose only for test and later ww will delete it .
+- PR templates save time on every future pull request
