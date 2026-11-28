@@ -17,3 +17,27 @@ and the number references your Issue.
 
 ``` git branch -d feature/1-add-resources ``` 
     - deleted the feature branch . -d is a flag that is safe delete . as it to remove after it completely merges like that 
+
+``` git push origin --delete feature/1-add-resources ```
+    - deletes branch from the GitHub.
+
+```
+    creating issues in github.
+    then creating new branch for the issue and solving them 
+    and commiting it and pushing it 
+    then accepting pull request in GitHub and merging them safely 
+    then delting the feature branch 
+```
+
+## Next Steps
+- Learn about rebasing and interactive rebase
+- Explore GitHub Actions for automation
+- Practice contributing to open source projects
+
+``` git push origin feature/3-add-next-steps gives Git the full address every time: "push to origin, on the branch feature/3-add-next-steps." Git has everything it needs for this one push.
+
+git push --set-upstream origin feature/3-add-next-steps does the same push, but also saves the address so next time you can just type git push and Git remembers where to go.
+
+This feature branch is going to be merged and deleted soon. There's no point saving the address if you're never going to push to it again. Just use the full address this one time and move on.
+
+```
