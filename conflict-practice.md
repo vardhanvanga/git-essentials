@@ -16,3 +16,8 @@
 - Merge conflicts are normal and not scary
 - Rebase rewrites history, so only use it on local branches
 - Interactive rebase is powerful for cleaning up work before sharing
+
+``` git rebase main ```
+Git took your "Add lessons learned section" commit, rewound the branch to match main (which now includes the teammate's commit), then re-applied your commit on top.
+
+Your feature branch is now directly ahead of main with no fork in the history. This makes the upcoming merge trivial.
