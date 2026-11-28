@@ -14,3 +14,6 @@ and the number references your Issue.
 
 ``` git push --set-upstream origin feature/1-add-resources ```
     - --set-upstream flag tells git to create the branch on github and link your local brnach to it .
+
+``` git branch -d feature/1-add-resources ``` 
+    - deleted the feature branch . -d is a flag that is safe delete . as it to remove after it completely merges like that 
