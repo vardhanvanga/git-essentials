@@ -41,3 +41,11 @@ git push --set-upstream origin feature/3-add-next-steps does the same push, but 
 This feature branch is going to be merged and deleted soon. There's no point saving the address if you're never going to push to it again. Just use the full address this one time and move on.
 
 ```
+PS C:\Users\vardh\OneDrive\Desktop\git-essentials> git branch -d feature/4-add-next-steps
+error: the branch 'feature/4-add-next-steps' is not fully merged
+hint: If you are sure you want to delete it, run 'git branch -D feature/4-add-next-steps'
+hint: Disable this message with "git config set advice.forceDeleteBranch false"
+
+getting error like above so -d worked before cause we used create a merge commit as it save every merge into main branch 
+but in this time we used squash and merge as it creates single commit out of all the commits to keep github clean so 
+git thinks the branch is not merge so it will bypasses by -D by forcefully .
