@@ -17,3 +17,6 @@ and the number references your Issue.
 
 ``` git branch -d feature/1-add-resources ``` 
     - deleted the feature branch . -d is a flag that is safe delete . as it to remove after it completely merges like that 
+
+``` git push origin --delete feature/1-add-resources ```
+    - deletes branch from the GitHub.
