@@ -20,3 +20,14 @@ and the number references your Issue.
 
 ``` git push origin --delete feature/1-add-resources ```
     - deletes branch from the GitHub.
+
+```
+    creating issues in github.
+    then creating new branch for the issue and solving them 
+    and commiting it and pushing it 
+    then accepting pull request in GitHub and merging them safely 
+    then delting the feature branch 
+```
+
+## Next Steps
+- Learn about rebasing and interactive rebase
