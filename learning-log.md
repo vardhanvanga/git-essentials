@@ -75,3 +75,8 @@ use command ``` git pull --rebase origin main```
 - 
    - to pull remote changes and rebase your commits
    - then use git push -u  origin main 
+
+13.  ``` git chekout main  ```
+      - to switches our local repo to mian branch 
+14. ``` git pull origin main ```
+      - downloads any new commits from GitHub and merge them into yout local main branch .
