@@ -26,7 +26,8 @@ Your feature branch is now directly ahead of main with no fork in the history. T
 
 - I use interactive rebase to polish commits before opening a PR
 
-- New commands i Used 
+## New commands i Used 
+
 ``` git status ``` - shows modified files 
 ``` git stash ``` - to temporarily set those changes aside
 
